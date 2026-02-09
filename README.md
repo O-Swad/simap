@@ -2,6 +2,8 @@
 
 Aplicación de escritorio (100% Python) para visualizar trayectorias de barcos en un mapa, consumiendo datos AIS simulados desde un topic MQTT. No usa JavaScript ni tecnologías web.
 
+Generado con IA. 
+
 ## Requisitos
 
 - Python 3.10+
