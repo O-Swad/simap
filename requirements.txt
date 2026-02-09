@@ -1,0 +1,4 @@
+paho-mqtt>=1.6.1
+tkintermapview>=1.29
+Pillow>=10.2.0
+global-land-mask>=1.0.0
